@@ -15,7 +15,6 @@
     _cssCurrent = '';
     _showNum = 15;
     randomnumber = Math.floor(Math.random() * 1000);
-    $('head').append('<script src="js/facebook-share.js" type="text/javascript"></script>');
     $.ajax({
       url: 'leftmenu.html'
     }).done(function(leftmenu) {
